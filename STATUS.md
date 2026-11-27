@@ -1269,3 +1269,9 @@
 - Confirmed live POC App production wording and screenshot galleries for POC App and World Cup Sweepstake.
 - Confirmed the deployed JavaScript includes slide scroll reset and all four World Cup Sweepstake images return HTTP 200 at their production URLs.
 - Pre-existing local backups, scratch files, generated previews, and temporary paths remained untracked and were not pushed.
+
+## 2026-11-27 — Experience dates corrected locally
+
+- Updated the Enterpryze Agentic AI Engineer date range from `May 2026 — Now` to `Jan 2026 — Oct 2026`.
+- Confirmed the Milner Browne SAP Business One Consultant date range is already `2018 — 2026`.
+- Local change only; no commit, push, or deployment performed.
