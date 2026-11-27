@@ -1274,4 +1274,5 @@
 
 - Updated the Enterpryze Agentic AI Engineer date range from `May 2026 — Now` to `Jan 2026 — Oct 2026`.
 - Confirmed the Milner Browne SAP Business One Consultant date range is already `2018 — 2026`.
-- Local change only; no commit, push, or deployment performed.
+- Committed locally as `46eb40d` (`Correct experience date range`).
+- Push and deployment are blocked because GitHub rejected the host's HTTPS credential; SSH is not authorized either.
